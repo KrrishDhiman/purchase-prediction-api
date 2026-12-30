@@ -1,0 +1,21 @@
+{
+  "served_model": "gru_b_3seed_ensemble",
+  "offline_test_metrics": {
+    "n": 465207,
+    "pos_rate_pct": 5.59,
+    "pr_auc": 0.3162,
+    "roc_auc": 0.7997,
+    "top10_buy_rate_pct": 26.39,
+    "top10_recall_pct": 47.17
+  },
+  "serving_full_test_metrics": {
+    "n": 465207,
+    "pos_rate_pct": 5.59,
+    "pr_auc": 0.3162,
+    "roc_auc": 0.7997,
+    "top10_buy_rate_pct": 26.39,
+    "top10_recall_pct": 47.17
+  },
+  "serving_single_spotcheck_500_max_diff": 4.9670537294321804e-08,
+  "full_test_elapsed_s": 4.06
+}

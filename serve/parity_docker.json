@@ -1,0 +1,22 @@
+{
+  "served_model": "gru_b_3seed_ensemble",
+  "offline_test_metrics": {
+    "n": 465207,
+    "pos_rate_pct": 5.59,
+    "pr_auc": 0.3162,
+    "roc_auc": 0.7997,
+    "top10_buy_rate_pct": 26.39,
+    "top10_recall_pct": 47.17
+  },
+  "http_parity": {
+    "target_url": "http://127.0.0.1:18000",
+    "n_rows": 10000,
+    "tolerance": 1e-05,
+    "errors": 0,
+    "max_abs_diff": 8.222915648392615e-08,
+    "mean_abs_diff": 5.333793470935233e-09,
+    "rows_exceeding_tol": 0,
+    "passed": true,
+    "elapsed_seconds": 98.5
+  }
+}

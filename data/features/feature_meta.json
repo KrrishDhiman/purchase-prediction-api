@@ -1,0 +1,36 @@
+{
+  "feature_columns": [
+    "cutoff_k",
+    "views_so_far",
+    "carts_so_far",
+    "seconds_since_start",
+    "gap_since_last_event",
+    "distinct_products",
+    "distinct_categories",
+    "last_price",
+    "mean_price",
+    "min_price",
+    "max_price",
+    "n_zero_price",
+    "last_event_type_code",
+    "hour_utc",
+    "prev_sessions",
+    "prev_purchases",
+    "prev_buy_rate",
+    "prev_events_total",
+    "prev_carts_total",
+    "hours_since_last_session"
+  ],
+  "event_type_code": {
+    "view": 0,
+    "cart": 1,
+    "purchase": 2
+  },
+  "row_counts": {
+    "train": 1321877,
+    "val": 363510,
+    "test": 465207,
+    "test_shifted": 234499
+  },
+  "elapsed_seconds": 56.0
+}

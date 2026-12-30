@@ -1,0 +1,24 @@
+# Core data preparation (Step 1)
+pandas>=2.2.0
+pyarrow>=17.0.0
+numpy>=1.26.0
+boto3>=1.35.0
+python-dotenv>=1.0.0
+
+# Testing & utilities (Step 3+)
+pytest>=8.0.0
+matplotlib>=3.9.0
+
+# Modeling & explainability (Step 4+)
+scikit-learn>=1.5.0
+lightgbm>=4.5.0
+shap>=0.46.0
+
+# Deep learning (Step 5+, CPU build installed locally via PyTorch CPU wheel index)
+torch>=2.5.0
+
+# Later steps (uncomment as we reach each step):
+# seaborn>=0.13.0
+# fastapi>=0.115.0
+# uvicorn>=0.32.0
+# streamlit>=1.40.0

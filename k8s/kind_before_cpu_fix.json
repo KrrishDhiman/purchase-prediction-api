@@ -1,0 +1,120 @@
+{
+  "base_url": "http://127.0.0.1:8080",
+  "levels": [
+    {
+      "concurrency": 2,
+      "runs": [
+        {
+          "concurrency": 2,
+          "duration_s": 10.05,
+          "total_requests": 376,
+          "ok_requests": 376,
+          "errors": 0,
+          "error_rate_pct": 0.0,
+          "rps": 37.42,
+          "client_p50_ms": 52.7,
+          "client_p95_ms": 57.49,
+          "client_p99_ms": 59.89,
+          "server_p50_ms": 3.35,
+          "server_p95_ms": 4.54,
+          "server_p99_ms": 5.71,
+          "network_p50_ms": 49.3,
+          "pod_distribution": {
+            "purchase-prediction-api-59f56fd465-2llqm": 188,
+            "purchase-prediction-api-59f56fd465-7npp9": 188
+          },
+          "run": 1,
+          "kubectl_top_pods": "NAME                                       CPU(cores)   MEMORY(bytes)   \npurchase-prediction-api-59f56fd465-2llqm   29m          199Mi           \npurchase-prediction-api-59f56fd465-7npp9   25m          199Mi"
+        },
+        {
+          "concurrency": 2,
+          "duration_s": 10.05,
+          "total_requests": 346,
+          "ok_requests": 346,
+          "errors": 0,
+          "error_rate_pct": 0.0,
+          "rps": 34.43,
+          "client_p50_ms": 55.94,
+          "client_p95_ms": 75.18,
+          "client_p99_ms": 96.27,
+          "server_p50_ms": 4.31,
+          "server_p95_ms": 14.39,
+          "server_p99_ms": 24.93,
+          "network_p50_ms": 51.14,
+          "pod_distribution": {
+            "purchase-prediction-api-59f56fd465-2llqm": 346
+          },
+          "run": 2,
+          "kubectl_top_pods": "NAME                                       CPU(cores)   MEMORY(bytes)   \npurchase-prediction-api-59f56fd465-2llqm   29m          199Mi           \npurchase-prediction-api-59f56fd465-7npp9   25m          199Mi"
+        }
+      ],
+      "mean_rps": 35.92,
+      "mean_client_p50_ms": 54.32,
+      "mean_client_p95_ms": 66.34,
+      "mean_client_p99_ms": 78.08,
+      "mean_server_p50_ms": 3.83,
+      "mean_server_p95_ms": 9.46,
+      "mean_network_p50_ms": 50.22,
+      "total_errors": 0,
+      "total_requests": 722
+    },
+    {
+      "concurrency": 8,
+      "runs": [
+        {
+          "concurrency": 8,
+          "duration_s": 10.04,
+          "total_requests": 639,
+          "ok_requests": 639,
+          "errors": 0,
+          "error_rate_pct": 0.0,
+          "rps": 63.61,
+          "client_p50_ms": 94.56,
+          "client_p95_ms": 366.25,
+          "client_p99_ms": 407.51,
+          "server_p50_ms": 41.47,
+          "server_p95_ms": 298.7,
+          "server_p99_ms": 374.11,
+          "network_p50_ms": 47.86,
+          "pod_distribution": {
+            "purchase-prediction-api-59f56fd465-2llqm": 242,
+            "purchase-prediction-api-59f56fd465-7npp9": 397
+          },
+          "run": 1,
+          "kubectl_top_pods": "NAME                                       CPU(cores)   MEMORY(bytes)   \npurchase-prediction-api-59f56fd465-2llqm   189m         199Mi           \npurchase-prediction-api-59f56fd465-7npp9   63m          197Mi"
+        },
+        {
+          "concurrency": 8,
+          "duration_s": 10.11,
+          "total_requests": 552,
+          "ok_requests": 552,
+          "errors": 0,
+          "error_rate_pct": 0.0,
+          "rps": 54.6,
+          "client_p50_ms": 59.67,
+          "client_p95_ms": 418.25,
+          "client_p99_ms": 517.57,
+          "server_p50_ms": 5.88,
+          "server_p95_ms": 397.35,
+          "server_p99_ms": 492.71,
+          "network_p50_ms": 50.01,
+          "pod_distribution": {
+            "purchase-prediction-api-59f56fd465-7npp9": 351,
+            "purchase-prediction-api-59f56fd465-2llqm": 201
+          },
+          "run": 2,
+          "kubectl_top_pods": "NAME                                       CPU(cores)   MEMORY(bytes)   \npurchase-prediction-api-59f56fd465-2llqm   460m         201Mi           \npurchase-prediction-api-59f56fd465-7npp9   380m         200Mi"
+        }
+      ],
+      "mean_rps": 59.11,
+      "mean_client_p50_ms": 77.12,
+      "mean_client_p95_ms": 392.25,
+      "mean_client_p99_ms": 462.54,
+      "mean_server_p50_ms": 23.68,
+      "mean_server_p95_ms": 348.02,
+      "mean_network_p50_ms": 48.94,
+      "total_errors": 0,
+      "total_requests": 1191
+    }
+  ]
+}

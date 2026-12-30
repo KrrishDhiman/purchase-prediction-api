@@ -1,0 +1,32 @@
+# Never send raw data, local artifacts, venvs, git history, or secrets into Docker build context
+.git/
+.gitignore
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+.aws/
+*.pem
+*.key
+*.csv
+*.csv.gz
+*.parquet
+*.npz
+*.zip
+*.7z
+data/raw/
+data/processed/
+data/sample/
+data/splits/
+data/features/
+data/tmp/
+data/eda/
+models/logreg_*.joblib
+models/lgbm_*.joblib
+models/gru/gru_a_*.pt
+train/plots/
+logs/
+*.log
+Purchase Prediction System Build Blueprint.md

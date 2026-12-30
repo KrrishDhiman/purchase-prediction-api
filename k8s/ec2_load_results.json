@@ -1,0 +1,163 @@
+{
+  "base_url": "http://<EC2_PUBLIC_IP>:30080",
+  "levels": [
+    {
+      "concurrency": 2,
+      "runs": [
+        {
+          "concurrency": 2,
+          "duration_s": 60.02,
+          "total_requests": 1681,
+          "ok_requests": 1681,
+          "errors": 0,
+          "error_rate_pct": 0.0,
+          "rps": 28.01,
+          "client_p50_ms": 70.17,
+          "client_p95_ms": 84.31,
+          "client_p99_ms": 107.92,
+          "server_p50_ms": 1.18,
+          "server_p95_ms": 1.58,
+          "server_p99_ms": 1.95,
+          "network_p50_ms": 68.93,
+          "pod_distribution": {
+            "purchase-prediction-api-6cfc4b7d7c-jzlg7": 900,
+            "purchase-prediction-api-6cfc4b7d7c-x7z86": 781
+          },
+          "run": 1,
+          "kubectl_top_pods": "NAME                                      CPU(cores)   MEMORY(bytes)   \npurchase-prediction-api-96d75dcf4-26lmt   6m           197Mi           \npurchase-prediction-api-96d75dcf4-l7rrs   5m           199Mi"
+        },
+        {
+          "concurrency": 2,
+          "duration_s": 60.06,
+          "total_requests": 1539,
+          "ok_requests": 1539,
+          "errors": 0,
+          "error_rate_pct": 0.0,
+          "rps": 25.62,
+          "client_p50_ms": 77.72,
+          "client_p95_ms": 88.38,
+          "client_p99_ms": 94.57,
+          "server_p50_ms": 1.67,
+          "server_p95_ms": 2.98,
+          "server_p99_ms": 3.32,
+          "network_p50_ms": 75.93,
+          "pod_distribution": {
+            "purchase-prediction-api-6cfc4b7d7c-jzlg7": 1539
+          },
+          "run": 2,
+          "kubectl_top_pods": "NAME                                      CPU(cores)   MEMORY(bytes)   \npurchase-prediction-api-96d75dcf4-26lmt   4m           198Mi           \npurchase-prediction-api-96d75dcf4-l7rrs   5m           198Mi"
+        },
+        {
+          "concurrency": 2,
+          "duration_s": 60.03,
+          "total_requests": 1758,
+          "ok_requests": 1758,
+          "errors": 0,
+          "error_rate_pct": 0.0,
+          "rps": 29.29,
+          "client_p50_ms": 67.36,
+          "client_p95_ms": 80.69,
+          "client_p99_ms": 90.06,
+          "server_p50_ms": 1.64,
+          "server_p95_ms": 3.37,
+          "server_p99_ms": 3.76,
+          "network_p50_ms": 65.46,
+          "pod_distribution": {
+            "purchase-prediction-api-6cfc4b7d7c-jzlg7": 1758
+          },
+          "run": 3,
+          "kubectl_top_pods": "NAME                                      CPU(cores)   MEMORY(bytes)   \npurchase-prediction-api-96d75dcf4-26lmt   4m           197Mi           \npurchase-prediction-api-96d75dcf4-l7rrs   4m           198Mi"
+        }
+      ],
+      "mean_rps": 27.64,
+      "mean_client_p50_ms": 71.75,
+      "mean_client_p95_ms": 84.46,
+      "mean_client_p99_ms": 97.52,
+      "mean_server_p50_ms": 1.5,
+      "mean_server_p95_ms": 2.64,
+      "mean_network_p50_ms": 70.11,
+      "total_errors": 0,
+      "total_requests": 4978
+    },
+    {
+      "concurrency": 8,
+      "runs": [
+        {
+          "concurrency": 8,
+          "duration_s": 60.06,
+          "total_requests": 6496,
+          "ok_requests": 6496,
+          "errors": 0,
+          "error_rate_pct": 0.0,
+          "rps": 108.15,
+          "client_p50_ms": 72.44,
+          "client_p95_ms": 88.79,
+          "client_p99_ms": 101.4,
+          "server_p50_ms": 1.2,
+          "server_p95_ms": 3.26,
+          "server_p99_ms": 4.62,
+          "network_p50_ms": 70.94,
+          "pod_distribution": {
+            "purchase-prediction-api-6cfc4b7d7c-jzlg7": 3254,
+            "purchase-prediction-api-6cfc4b7d7c-x7z86": 3242
+          },
+          "run": 1,
+          "kubectl_top_pods": "NAME                                      CPU(cores)   MEMORY(bytes)   \npurchase-prediction-api-96d75dcf4-26lmt   5m           198Mi           \npurchase-prediction-api-96d75dcf4-l7rrs   5m           198Mi"
+        },
+        {
+          "concurrency": 8,
+          "duration_s": 60.06,
+          "total_requests": 6755,
+          "ok_requests": 6755,
+          "errors": 0,
+          "error_rate_pct": 0.0,
+          "rps": 112.48,
+          "client_p50_ms": 70.09,
+          "client_p95_ms": 83.75,
+          "client_p99_ms": 92.98,
+          "server_p50_ms": 1.05,
+          "server_p95_ms": 2.6,
+          "server_p99_ms": 3.94,
+          "network_p50_ms": 68.88,
+          "pod_distribution": {
+            "purchase-prediction-api-6cfc4b7d7c-jzlg7": 2564,
+            "purchase-prediction-api-6cfc4b7d7c-x7z86": 4191
+          },
+          "run": 2,
+          "kubectl_top_pods": "NAME                                      CPU(cores)   MEMORY(bytes)   \npurchase-prediction-api-96d75dcf4-26lmt   5m           198Mi           \npurchase-prediction-api-96d75dcf4-l7rrs   5m           198Mi"
+        },
+        {
+          "concurrency": 8,
+          "duration_s": 60.08,
+          "total_requests": 6446,
+          "ok_requests": 6446,
+          "errors": 0,
+          "error_rate_pct": 0.0,
+          "rps": 107.28,
+          "client_p50_ms": 71.89,
+          "client_p95_ms": 97.21,
+          "client_p99_ms": 107.03,
+          "server_p50_ms": 1.27,
+          "server_p95_ms": 4.17,
+          "server_p99_ms": 5.97,
+          "network_p50_ms": 70.13,
+          "pod_distribution": {
+            "purchase-prediction-api-6cfc4b7d7c-x7z86": 4958,
+            "purchase-prediction-api-6cfc4b7d7c-jzlg7": 1488
+          },
+          "run": 3,
+          "kubectl_top_pods": "NAME                                      CPU(cores)   MEMORY(bytes)   \npurchase-prediction-api-96d75dcf4-26lmt   5m           197Mi           \npurchase-prediction-api-96d75dcf4-l7rrs   5m           198Mi"
+        }
+      ],
+      "mean_rps": 109.3,
+      "mean_client_p50_ms": 71.47,
+      "mean_client_p95_ms": 89.92,
+      "mean_client_p99_ms": 100.47,
+      "mean_server_p50_ms": 1.17,
+      "mean_server_p95_ms": 3.34,
+      "mean_network_p50_ms": 69.98,
+      "total_errors": 0,
+      "total_requests": 19697
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+# Python virtual environments & cache
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Raw & processed data (never commit datasets to Git)
+*.csv
+*.csv.gz
+*.parquet
+*.npz
+*.zip
+*.7z
+data/raw/
+data/processed/
+data/sample/
+data/tmp/
+
+# Keep scripts inside data/ tracked if any
+!data/*.py
+!data/README.md
+
+# Secrets, credentials & local config (never commit keys)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.ppk
+credentials
+credentials.json
+aws_credentials*
+.aws/
+secrets/
+*.secret
+
+# Model artifacts & large binaries
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.onnx
+models/
+mlruns/
+
+# Logs & OS clutter
+logs/
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Local planning blueprint & private notes (keep out of Git)
+Purchase Prediction System Build Blueprint.md
+train/NOTES.md
+STEP7_REPORT.md
